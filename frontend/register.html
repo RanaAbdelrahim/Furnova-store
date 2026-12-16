@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.dataset.theme = localStorage.getItem("fs_theme") || "dark";</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;700&family=Playfair+Display+SC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/pages/auth.css"><link rel="stylesheet" href="css/responsive.css"><title>Create account</title></head>
+<body data-page="register"><div id="site-header"></div>
+<main class="auth"><div class="auth-side"><h2>Make every room feel like yours.</h2><p>Create a free account to save favourites, follow your deliveries and reorder in a click.</p></div>
+<div class="auth-form-wrap"><div class="auth-card"><h1>Create account</h1><p class="sub">It only takes a minute.</p>
+<form id="registerForm" novalidate>
+  <div class="field"><label for="fullName">Full name</label><input id="fullName" name="fullName" type="text" autocomplete="name"></div>
+  <div class="row"><div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email"></div>
+  <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div></div>
+  <div class="field"><label for="password">Password</label><div class="pw-wrap"><input id="password" name="password" type="password" autocomplete="new-password"><button type="button" data-toggle-pw="password" aria-pressed="false">Show</button></div></div>
+  <div class="field"><label for="confirm">Confirm password</label><div class="pw-wrap"><input id="confirm" name="confirm" type="password" autocomplete="new-password"><button type="button" data-toggle-pw="confirm" aria-pressed="false">Show</button></div></div>
+  <div class="field"><label class="check"><input type="checkbox" name="terms" id="terms"> <span>I agree to the <a href="#" class="text-link" id="termsLink">Terms and Conditions</a></span></label></div>
+  <button class="btn btn-primary btn-block" type="submit">Create account</button>
+</form>
+<p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+<p class="notice">Your password is hashed with bcrypt and is never stored or shown in plain text.</p></div></div></main>
+<dialog id="termsDialog"><div class="dlg-head"><h2>Terms and Conditions</h2><button type="button" class="icon-btn" data-close aria-label="Close">✕</button></div>
+<p class="muted">This store was created for a university project. No real orders are fulfilled and no real payments are processed. Your account details and orders are saved in the project&#39;s database; your password is stored only as a bcrypt hash. Your cart and wishlist stay in your own browser.</p>
+<button class="btn btn-primary" data-close>Got it</button></dialog>
+<div id="site-footer"></div><script src="js/api.js"></script><script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/main.js"></script><script src="js/auth.js"></script></body></html>

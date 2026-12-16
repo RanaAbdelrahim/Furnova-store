@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.dataset.theme = localStorage.getItem("fs_theme") || "dark";</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;700&family=Playfair+Display+SC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/pages/shop.css"><link rel="stylesheet" href="css/pages/dashboard.css"><link rel="stylesheet" href="css/responsive.css"><title>My Account</title></head>
+<body data-page="dashboard"><div id="site-header"></div>
+<main><div class="page-head"><div class="container"><div class="crumbs"><a href="index.html">Home</a> / My account</div><h1>My account</h1></div></div>
+<div class="container dash">
+  <aside class="side"><div class="profile-mini"><div class="avatar" id="avatar">S</div><div><strong id="miniName"></strong><span id="miniEmail"></span></div></div>
+    <div class="tabs" role="tablist" aria-label="Account sections">
+      <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+      <button role="tab" data-tab="profile" aria-selected="false">Personal information</button>
+      <button role="tab" data-tab="orders" aria-selected="false">My orders</button>
+      <button role="tab" data-tab="addresses" aria-selected="false">Saved addresses</button>
+      <button role="tab" data-tab="wishlist" aria-selected="false">Wishlist <span class="badge" id="wlCount">0</span></button>
+      <button class="logout" id="logoutBtn">Log out</button></div></aside>
+  <section class="panel" id="panel" tabindex="-1" aria-live="polite"></section>
+</div></main>
+<div id="site-footer"></div><script src="js/api.js"></script><script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/main.js"></script><script src="js/dashboard.js"></script></body></html>

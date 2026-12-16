@@ -1,0 +1,29 @@
+/* admin.css — extra styles for admin.html only (it re-uses the dashboard layout and the site design system). */
+.toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 18px; }
+.toolbar .grow { flex: 1 1 220px; } .toolbar input, .toolbar select { min-height: 42px; }
+.toolbar select { width: auto; }
+.btn-danger { background: var(--danger); color: #fff; } .btn-danger:hover { filter: brightness(1.1); }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+.tbl { width: 100%; border-collapse: collapse; font-size: .92rem; min-width: 720px; }
+.tbl th, .tbl td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.tbl th { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); background: var(--surface-2); white-space: nowrap; }
+.tbl tr:last-child td { border-bottom: 0; }
+.tbl .thumb { width: 48px; height: 48px; object-fit: cover; border-radius: 4px; background: var(--surface-2); }
+.tbl .pname { font-weight: 600; } .tbl .pcat { font-size: .8rem; color: var(--muted); }
+.tbl .actions { white-space: nowrap; display: flex; gap: 6px; }
+.tbl input.num { width: 92px; min-height: 36px; padding: 4px 10px; }
+.tbl tr.dirty td { background: rgba(254,165,0,.08); }
+.tbl .low { color: var(--danger); font-weight: 700; }
+.pill { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: .75rem; font-weight: 700; border: 1px solid currentColor; }
+.pill.admin { color: var(--accent); } .pill.user { color: var(--muted); } .pill.feat { color: var(--ok); }
+.row-end { display: flex; justify-content: flex-end; }
+dialog.wide { width: min(760px, calc(100% - 32px)); }
+dialog .row .btn { flex: 1 1 140px; }
+.img-preview { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.img-preview figure { margin: 0; position: relative; } .img-preview img { width: 64px; height: 64px; object-fit: cover; border-radius: 4px; background: var(--surface-2); border: 1px solid var(--line); }
+.img-preview figcaption { position: absolute; left: 0; bottom: 0; right: 0; text-align: center; background: var(--accent); color: var(--accent-ink); font-size: .62rem; font-weight: 700; border-radius: 0 0 4px 4px; }
+textarea { resize: vertical; }
+.sel-sm { min-height: 36px; padding: 4px 10px; width: auto; }
+.order-head .cust { min-width: 150px; } .order-head .cust small { display: block; color: var(--muted); }
+.stats.four { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+.admin-denied { max-width: 520px; margin: 40px auto; }

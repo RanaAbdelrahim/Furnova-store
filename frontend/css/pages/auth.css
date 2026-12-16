@@ -1,0 +1,9 @@
+.auth { min-height: calc(100vh - 160px); display: grid; grid-template-columns: 1fr 1fr; }
+.auth-side { background: linear-gradient(0deg, rgba(0,0,0,.55), rgba(0,0,0,.55)), url(../../assets/images/hero.jpg) center / cover #333; color: #fff; display: flex; flex-direction: column; justify-content: flex-end; padding: 56px; }
+.auth-side h2 { font-size: 2rem; max-width: 14ch; } .auth-side p { max-width: 40ch; opacity: .9; }
+.auth-form-wrap { display: flex; align-items: center; justify-content: center; padding: 48px 24px; }
+.auth-card { width: min(440px, 100%); }
+.auth-card .sub { color: var(--muted); margin-bottom: 26px; }
+.auth-meta { display: flex; justify-content: space-between; align-items: center; margin: 4px 0 22px; flex-wrap: wrap; gap: 8px; }
+.auth-meta a, .auth-switch a, .text-link { color: var(--accent); font-weight: 600; } .auth-switch { text-align: center; margin-top: 22px; color: var(--muted); }
+.notice { font-size: .82rem; color: var(--muted); margin-top: 18px; padding: 10px 12px; border: 1px dashed var(--line); border-radius: 4px; }

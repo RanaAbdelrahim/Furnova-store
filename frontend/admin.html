@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.dataset.theme = localStorage.getItem("fs_theme") || "dark";</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;700&family=Playfair+Display+SC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/pages/shop.css"><link rel="stylesheet" href="css/pages/dashboard.css"><link rel="stylesheet" href="css/pages/admin.css"><link rel="stylesheet" href="css/responsive.css"><title>Admin</title></head>
+<body data-page="admin"><div id="site-header"></div>
+<main><div class="page-head"><div class="container"><div class="crumbs"><a href="index.html">Home</a> / Admin</div><h1>Admin management</h1><p>Manage products, customer orders and registered users.</p></div></div>
+<div class="container dash" id="adminRoot">
+  <aside class="side"><div class="profile-mini"><div class="avatar" id="avatar">A</div><div><strong id="miniName"></strong><span id="miniEmail"></span></div></div>
+    <div class="tabs" role="tablist" aria-label="Admin sections">
+      <button role="tab" data-tab="products" aria-selected="true">Products</button>
+      <button role="tab" data-tab="orders" aria-selected="false">Orders</button>
+      <button role="tab" data-tab="users" aria-selected="false">Users</button>
+      <button id="storeBtn" onclick="location.href='index.html'">← Back to store</button>
+      <button class="logout" id="logoutBtn">Log out</button></div></aside>
+  <section class="panel" id="panel" tabindex="-1" aria-live="polite"><p class="muted">Checking your permissions…</p></section>
+</div></main>
+
+<dialog id="productDialog" class="wide" aria-labelledby="pdTitle">
+  <form id="productForm" novalidate>
+    <div class="dlg-head"><h2 id="pdTitle">Add product</h2><button type="button" class="icon-btn" data-close aria-label="Close">✕</button></div>
+    <div class="row"><div class="field"><label for="pName">Name</label><input id="pName" name="name" type="text" maxlength="100"></div>
+      <div class="field"><label for="pCategory">Category</label><input id="pCategory" name="category" type="text" list="catList" maxlength="40" placeholder="Pick one or type a new category"><datalist id="catList"></datalist></div></div>
+    <div class="row"><div class="field"><label for="pPrice">Price ($)</label><input id="pPrice" name="price" type="text" inputmode="decimal"></div>
+      <div class="field"><label for="pOld">Old price ($, optional)</label><input id="pOld" name="oldPrice" type="text" inputmode="decimal" placeholder="Shows a sale tag"></div>
+      <div class="field"><label for="pStock">Stock</label><input id="pStock" name="stock" type="text" inputmode="numeric"></div>
+      <div class="field"><label for="pRating">Rating (0–5)</label><input id="pRating" name="rating" type="text" inputmode="decimal" placeholder="0"></div></div>
+    <div class="row"><div class="field"><label for="pMaterial">Material</label><input id="pMaterial" name="material" type="text" maxlength="120"></div>
+      <div class="field"><label for="pColors">Colours (comma separated)</label><input id="pColors" name="colors" type="text" placeholder="Oak, Walnut"></div></div>
+    <div class="row"><div class="field"><label for="pW">Width (cm)</label><input id="pW" name="width" type="text" inputmode="decimal"></div>
+      <div class="field"><label for="pD">Depth (cm)</label><input id="pD" name="depth" type="text" inputmode="decimal"></div>
+      <div class="field"><label for="pH">Height (cm)</label><input id="pH" name="height" type="text" inputmode="decimal"></div></div>
+    <div class="field"><label for="pImages">Images — one path or URL per line (the first one is the main image)</label>
+      <textarea id="pImages" name="images" rows="3" placeholder="assets/images/products/my-chair.jpg"></textarea><div class="img-preview" id="imgPreview" aria-label="Image preview"></div></div>
+    <div class="field"><label for="pDesc">Description</label><textarea id="pDesc" name="description" rows="4" maxlength="2000"></textarea></div>
+    <div class="field"><label class="check"><input type="checkbox" name="isFeatured" id="pFeatured"> <span>Featured — show this product on the landing page</span></label></div>
+    <button class="btn btn-primary btn-block" type="submit" id="pdSubmit">Save product</button>
+  </form>
+</dialog>
+
+<dialog id="confirmDialog" aria-labelledby="cdTitle">
+  <div class="dlg-head"><h2 id="cdTitle">Delete product?</h2><button type="button" class="icon-btn" data-close aria-label="Close">✕</button></div>
+  <p id="cdText" class="muted"></p>
+  <div class="row"><button class="btn btn-outline" data-close>Cancel</button><button class="btn btn-danger" id="cdYes">Delete</button></div>
+</dialog>
+<div id="site-footer"></div><script src="js/api.js"></script><script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/main.js"></script><script src="js/admin.js"></script></body></html>

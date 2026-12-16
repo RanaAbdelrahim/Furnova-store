@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.dataset.theme = localStorage.getItem("fs_theme") || "dark";</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;700&family=Playfair+Display+SC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/pages/shop.css"><link rel="stylesheet" href="css/responsive.css"><title>Shop</title></head>
+<body data-page="shop"><div id="site-header"></div>
+<main><div class="page-head"><div class="container"><div class="crumbs"><a href="index.html">Home</a> / Shop</div><h1>Shop the collection</h1><p>Sofas, chairs, tables, beds, wardrobes and decorations — made to last and ready to ship.</p></div></div>
+<div class="container section">
+  <div class="shop-tools">
+    <div class="field" style="margin:0"><label class="sr" for="q" style="position:absolute;left:-9999px">Search products</label><input type="search" id="q" placeholder="Search furniture, e.g. oak table" autocomplete="off"></div>
+    <div class="field" style="margin:0"><label class="sr" for="sort" style="position:absolute;left:-9999px">Sort by</label>
+      <select id="sort"><option value="popularity">Sort: Most popular</option><option value="price-asc">Price: Low to high</option><option value="price-desc">Price: High to low</option><option value="rating">Top rated</option></select></div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+  <p class="result-count" id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden><h2>No products found</h2><p>Try a different search term or category.</p><button class="btn btn-outline" id="reset">Clear filters</button></div>
+</div></main>
+<div id="site-footer"></div><script src="js/api.js"></script><script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/main.js"></script><script src="js/shop.js"></script></body></html>

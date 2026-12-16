@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Furnova</title>
+  <meta name="description" content="Handcrafted sofas, beds, tables and more. Shop timeless furniture for every home.">
+  <script>document.documentElement.dataset.theme = localStorage.getItem("fs_theme") || "dark";</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Manrope:wght@400;500;600;700&family=Old+Standard+TT&family=Playfair+Display:wght@700&family=Playfair+Display+SC&family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body class="landing-body" data-page="home">
+<div class="page-wrap" id="pageWrap">
+<main class="page" id="page">
+
+  <!-- HERO -->
+  <div class="abs hero-img" role="img" aria-label="Elegant living room"></div>
+  <div class="abs hero-shade"></div>
+  <a class="abs logo" href="index.html">Furnova</a>
+  <nav class="abs nav" aria-label="Main">
+    <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="cart.html">Cart</a><a href="dashboard.html">Account</a><a href="login.html">Login</a>
+  </nav>
+  <a class="abs btn-register" href="register.html">Register</a>
+  <div class="abs line-top"></div>
+  <h1 class="abs hero-h1">Timeless Furniture For Beautiful Homes</h1>
+  <p class="abs hero-sub">Discover handcrafted sofas, chairs and tables made to last</p>
+  <a class="abs scroll-chev" href="#about" aria-label="Scroll down"><svg viewBox="0 0 23 23" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8l7.5 7.5L19 8"/></svg></a>
+
+  <!-- ABOUT -->
+  <section id="about" aria-label="About us">
+    <div class="abs badge">
+      <div class="b-border"></div><div class="b-inner"></div><div class="b-gap b-gap-t"></div><div class="b-gap b-gap-b"></div>
+      <div class="b-num">25</div><div class="b-txt">years of experience</div>
+    </div>
+    <div class="abs label about-label">About Us</div>
+    <h2 class="abs about-h">Crafting Furniture That Feels Like Home</h2>
+    <p class="abs about-p">We design and build furniture that brings comfort, character and quality to everyday living. Every piece is made from carefully selected materials by skilled craftspeople, then finished by hand. From cosy sofas to solid oak tables, our collection is made to be lived with, loved and passed on for many years to come.</p>
+  </section>
+
+  <!-- ROOMS / CATEGORIES -->
+  <a class="abs room room-1" href="shop.html?cat=Sofas"><span>Sofas</span></a>
+  <a class="abs room room-2" href="shop.html?cat=Wardrobes"><span>Wardrobes</span></a>
+  <a class="abs room room-3" href="shop.html?cat=Chairs"><span>Chairs</span></a>
+  <a class="abs room room-4" href="shop.html?cat=Tables"><span>Tables</span></a>
+
+  <!-- FEATURED PRODUCTS — cards are loaded from the API (GET /api/products?featured=true) by landing.js -->
+  <div class="abs label fp-label">Bestsellers</div>
+  <h2 class="abs fp-h">Featured Pieces</h2>
+  <a class="abs fp-all" href="shop.html">View all products</a>
+  <div class="abs fp-grid" id="featuredGrid" aria-live="polite">
+    <div class="fp-skel"></div><div class="fp-skel"></div><div class="fp-skel"></div><div class="fp-skel"></div>
+  </div>
+
+  <div class="shift">
+
+  <!-- FEATURES -->
+  <div class="abs label feat-label">Our Promise</div>
+  <h2 class="abs feat-h">Service That Comes With Every Piece</h2>
+  <div class="abs feat-row feat-row-1">
+        <div class="feat"><svg class="feat-ic" viewBox="0 0 24 24" fill="none" stroke="#FEA500" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h13v10H1zM14 9h4l3 3v4h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+          <h3>Free Delivery</h3><p>Free white-glove delivery on every order over $500</p></div>
+        <div class="feat"><svg class="feat-ic" viewBox="0 0 24 24" fill="none" stroke="#FEA500" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5"/></svg>
+          <h3>Easy Returns</h3><p>Changed your mind? Return any piece within 30 days</p></div>
+        <div class="feat"><svg class="feat-ic" viewBox="0 0 24 24" fill="none" stroke="#FEA500" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>
+          <h3>Quality Materials</h3><p>Solid wood, premium fabrics and durable finishes</p></div>
+  </div>
+  <div class="abs feat-row feat-row-2">
+        <div class="feat"><svg class="feat-ic" viewBox="0 0 24 24" fill="none" stroke="#FEA500" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17L17 3l4 4L7 21zM8 12l2 2M11 9l2 2M14 6l2 2"/></svg>
+          <h3>Custom Sizes</h3><p>Select pieces can be made to fit your space</p></div>
+        <div class="feat"><svg class="feat-ic" viewBox="0 0 24 24" fill="none" stroke="#FEA500" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <h3>Design Advice</h3><p>Free consultation with our interior specialists</p></div>
+        <div class="feat"><svg class="feat-ic" viewBox="0 0 24 24" fill="none" stroke="#FEA500" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg>
+          <h3>Secure Payment</h3><p>Safe checkout with trusted payment methods</p></div>
+        <div class="feat"><svg class="feat-ic" viewBox="0 0 24 24" fill="none" stroke="#FEA500" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 14h3v5H3zM18 14h3v5h-3z"/></svg>
+          <h3>Fast Support</h3><p>Friendly help seven days a week</p></div>
+  </div>
+  <div class="abs feat-row feat-row-3">
+        <div class="feat"><svg class="feat-ic" viewBox="0 0 24 24" fill="none" stroke="#FEA500" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4C9 4 4 9 4 15a5 5 0 0 0 5 5c6 0 11-5 11-16zM4 20c3-6 7-9 11-11"/></svg>
+          <h3>Eco Friendly</h3><p>Responsibly sourced timber and recycled packaging</p></div>
+        <div class="feat"><svg class="feat-ic" viewBox="0 0 24 24" fill="none" stroke="#FEA500" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.5 2.5-2.5-.7-.7-2.5z"/></svg>
+          <h3>Assembly Service</h3><p>Our team can assemble your furniture at home</p></div>
+        <div class="feat"><svg class="feat-ic" viewBox="0 0 24 24" fill="none" stroke="#FEA500" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg>
+          <h3>2-Year Warranty</h3><p>Every piece is covered against manufacturing faults</p></div>
+        <div class="feat"><svg class="feat-ic" viewBox="0 0 24 24" fill="none" stroke="#FEA500" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8S10 3 7.5 4.5 9 8 12 8zM12 8s2-5 4.5-3.5S15 8 12 8z"/></svg>
+          <h3>Gift Cards</h3><p>Give the gift of a beautiful home to someone special</p></div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="abs faq-img" role="img" aria-label="Showroom"></div>
+  <div class="abs label faq-label">Need Help?</div>
+  <h2 class="abs faq-h">Frequently Asked Questions</h2>
+  <div class="abs faq-list" id="faq">
+    <div class="faq-item"><button class="faq-q" aria-expanded="false"><span>What materials do you use?</span><svg viewBox="0 0 23 23" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8l7.5 7.5L19 8"/></svg></button><p class="faq-a">Solid oak, beech and walnut frames, plus responsibly sourced fabrics, leather and marble finishes.</p></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false"><span>Is delivery included?</span><svg viewBox="0 0 23 23" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8l7.5 7.5L19 8"/></svg></button><p class="faq-a">Delivery is free on orders over $500. Smaller orders ship for a flat $49 fee.</p></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false"><span>Can I return a piece?</span><svg viewBox="0 0 23 23" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8l7.5 7.5L19 8"/></svg></button><p class="faq-a">Yes. Unused items can be returned within 30 days of delivery for a full refund.</p></div>
+    <div class="faq-item open"><button class="faq-q" aria-expanded="true"><span>How can I order?</span><svg viewBox="0 0 23 23" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8l7.5 7.5L19 8"/></svg></button><p class="faq-a">Ordering is easy through our website. Simply choose your pieces, add them to your cart, and complete the checkout process.</p></div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <div class="abs label t-label">Our Clients</div>
+  <h2 class="abs t-h">What Customers Say</h2>
+  <button class="abs t-arrow t-prev" aria-label="Previous reviews"><svg viewBox="0 0 35 35" width="35" height="35" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M31 17.5H4M14 7.5l-10 10 10 10"/></svg></button>
+  <button class="abs t-arrow t-next" aria-label="Next reviews"><svg viewBox="0 0 35 35" width="35" height="35" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17.5h27M21 7.5l10 10-10 10"/></svg></button>
+  <div class="abs t-cards">
+      <article class="t-card t-card-1" data-card="0">
+        <div class="t-inner">
+          <div class="t-head">
+            <img class="t-avatar" src="assets/images/avatar-1.jpg" alt="" width="74" height="74">
+            <div class="t-meta">
+              <div class="t-name"></div>
+              <div class="t-guide"><span class="t-lg">Local Guide</span><span class="t-rv">27 reviews</span></div>
+              <div class="t-stars"><span class="stars5"><svg viewBox="0 0 24 24" width="15.4" height="15.4" fill="#FEA500"><path d="M12 2l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.6L7 14.5l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15.4" fill="#FEA500"><path d="M12 2l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.6L7 14.5l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15.4" fill="#FEA500"><path d="M12 2l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.6L7 14.5l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15.4" fill="#FEA500"><path d="M12 2l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.6L7 14.5l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15.4" fill="#FEA500"><path d="M12 2l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.6L7 14.5l-5.3-5 7.2-.9z"/></svg></span><span class="t-time">6 months ago</span></div>
+            </div>
+          </div>
+          <p class="t-text"></p>
+        </div>
+        <span class="t-g"><svg viewBox="0 0 48 48" width="22.44" height="22.44"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg></span>
+      </article>
+      <article class="t-card t-card-2" data-card="1">
+        <div class="t-inner">
+          <div class="t-head">
+            <img class="t-avatar" src="assets/images/avatar-2.jpg" alt="" width="74" height="74">
+            <div class="t-meta">
+              <div class="t-name"></div>
+              <div class="t-guide"><span class="t-lg">Local Guide</span><span class="t-rv">27 reviews</span></div>
+              <div class="t-stars"><span class="stars5"><svg viewBox="0 0 24 24" width="15.4" height="15.4" fill="#FEA500"><path d="M12 2l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.6L7 14.5l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15.4" fill="#FEA500"><path d="M12 2l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.6L7 14.5l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15.4" fill="#FEA500"><path d="M12 2l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.6L7 14.5l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15.4" fill="#FEA500"><path d="M12 2l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.6L7 14.5l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15.4" fill="#FEA500"><path d="M12 2l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.6L7 14.5l-5.3-5 7.2-.9z"/></svg></span><span class="t-time">6 months ago</span></div>
+            </div>
+          </div>
+          <p class="t-text"></p>
+        </div>
+        <span class="t-g"><svg viewBox="0 0 48 48" width="22.44" height="22.44"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg></span>
+      </article>
+  </div>
+  <div class="abs dots" id="dots"><span></span><span></span><span class="on"></span><span></span></div>
+
+  <!-- GALLERY -->
+  <div class="abs label gal-label">Collections</div>
+  <h2 class="abs gal-h">Curated Spaces For Modern Living</h2>
+  <p class="abs gal-p">Browse rooms styled by our designers and find inspiration for your own home.</p>
+  <div class="abs gal-img gal-right"></div>
+  <div class="abs gal-img gal-main"></div>
+  <div class="abs gal-img gal-left"></div>
+  <div class="abs gal-title">Dining</div>
+  <div class="abs gal-line"></div><div class="abs gal-mark"></div>
+  <div class="abs gal-cap">Home Office</div>
+
+  <!-- CTA -->
+  <div class="abs cta-box"></div>
+  <p class="abs cta-text">Ready to transform your home? Visit our shop and find your next favourite piece today.</p>
+  <a class="abs cta-btn" href="shop.html">Shop The Collection</a>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="abs foot-white"></div><div class="abs foot-bar"></div>
+    <a class="abs f-logo" href="index.html">Furnova</a>
+    <a class="abs f-link" style="left:321px;top:4650px" href="index.html">Home</a>
+    <a class="abs f-link" style="left:321px;top:4695px" href="shop.html">Shop</a>
+    <a class="abs f-link" style="left:321px;top:4741px" href="#about">About Us</a>
+    <a class="abs f-link" style="left:484px;top:4650px" href="cart.html">Cart</a>
+    <a class="abs f-link" style="left:484px;top:4695px" href="login.html">Login</a>
+    <a class="abs f-link" style="left:484px;top:4741px" href="register.html">Register</a>
+    <span class="abs f-link f-bold" style="left:673px;top:4650px">Contact Info</span>
+    <svg class="abs" style="left:670px;top:4699px" width="16" height="16" viewBox="0 0 24 24" fill="#393C42"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    <a class="abs f-link" style="left:693px;top:4695px" href="tel:570055777">570 055777</a>
+    <svg class="abs" style="left:672px;top:4746px" width="12" height="12" viewBox="0 0 24 24" fill="#393C42"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+    <span class="abs f-link" style="left:693px;top:4741px">Japan, Chuodori</span>
+    <a class="abs f-link" style="left:1006px;top:4650px" href="mailto:hello@maison-furniture.com">hello@maison.com</a>
+    <a class="abs f-link" style="left:1006px;top:4695px" href="mailto:orders@maison-furniture.com">orders@maison.com</a>
+    <a class="abs f-link" style="left:1006px;top:4741px" href="mailto:support@maison-furniture.com">support@maison.com</a>
+    <i class="abs sq" style="left:302px;top:4659px"></i><i class="abs sq" style="left:465px;top:4659px"></i><i class="abs sq" style="left:987px;top:4659px"></i>
+    <i class="abs sq" style="left:302px;top:4705px"></i><i class="abs sq" style="left:465px;top:4705px"></i><i class="abs sq" style="left:987px;top:4705px"></i>
+    <i class="abs sq" style="left:302px;top:4751px"></i><i class="abs sq" style="left:465px;top:4751px"></i><i class="abs sq" style="left:987px;top:4751px"></i>
+    <p class="abs copy">© 2026 Maison Furniture. All Rights Reserved.</p>
+    <a class="abs soc" style="left:1083px" href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="#23262D"><path d="M14 8V6.5c0-.7.2-1 1.2-1H17V2h-2.6C11.6 2 10 3.7 10 6.2V8H7.5v3.5H10V22h4V11.5h2.7L17 8z"/></svg></a>
+    <a class="abs soc" style="left:1131px" href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#23262D" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#23262D"/></svg></a>
+    <a class="abs soc" style="left:1179px" href="https://x.com" target="_blank" rel="noopener" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="#23262D"><path d="M17.8 3h3.2l-7 8 8.2 10.8h-6.4l-5-6.5-5.7 6.5H1.9l7.5-8.6L1.5 3H8l4.5 6zm-1.1 16.9h1.8L7.4 4.9H5.5z"/></svg></a>
+  </footer>
+
+  </div><!-- /.shift -->
+</main>
+</div>
+<button class="theme-fab" id="themeFab" aria-label="Switch light/dark theme"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+<script src="js/api.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script src="js/landing.js"></script>
+</body>
+</html>

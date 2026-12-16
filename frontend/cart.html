@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.dataset.theme = localStorage.getItem("fs_theme") || "dark";</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;700&family=Playfair+Display+SC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/pages/cart.css"><link rel="stylesheet" href="css/responsive.css"><title>Your Cart</title></head>
+<body data-page="cart"><div id="site-header"></div>
+<main><div class="page-head"><div class="container"><div class="crumbs"><a href="index.html">Home</a> / Cart</div><h1>Shopping cart</h1></div></div>
+<div class="container cart-layout">
+  <section id="cartList" aria-label="Cart items"></section>
+  <aside class="summary" id="cartSummary" aria-label="Order summary"><h2>Order summary</h2>
+    <div class="sum-row"><span>Subtotal</span><span id="sumSub"></span></div>
+    <div class="sum-row"><span>Shipping</span><span id="sumShip"></span></div>
+    <p id="shipNote"></p>
+    <div class="sum-row sum-total"><span>Total</span><span id="sumTotal"></span></div>
+    <button class="btn btn-primary btn-block" id="checkoutBtn">Checkout</button>
+    <a class="btn btn-outline btn-block" href="shop.html">Continue shopping</a></aside>
+</div></main>
+<dialog id="checkoutDialog" aria-labelledby="dlgTitle">
+  <form id="checkoutForm" novalidate>
+    <div class="dlg-head"><h2 id="dlgTitle">Delivery details</h2><button type="button" class="icon-btn" data-close aria-label="Close">✕</button></div>
+    <p class="dlg-total">Order total: <span id="dlgTotal"></span></p>
+    <div class="field"><label for="fullName">Full name</label><input id="fullName" name="fullName" type="text" autocomplete="name"></div>
+    <div class="row"><div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+    <div class="field"><label for="city">City</label><input id="city" name="city" type="text" autocomplete="address-level2"></div></div>
+    <div class="field"><label for="address">Street address</label><input id="address" name="address" type="text" autocomplete="street-address"></div>
+    <fieldset class="field" style="border:0;padding:0"><legend style="font-weight:600;font-size:.9rem;margin-bottom:8px">Payment method</legend>
+      <div class="radio-row"><label><input type="radio" name="payment" value="Cash on delivery" checked> Cash on delivery</label><label><input type="radio" name="payment" value="Card on delivery"> Card on delivery</label></div></fieldset>
+    <button class="btn btn-primary btn-block" type="submit" style="margin-top:16px">Place order</button>
+  </form>
+  <div class="done" id="orderDone" hidden><div class="tick">✓</div><h2>Thank you!</h2><p>Your order <strong id="orderNo"></strong> has been placed. Total: <strong id="orderTotalDone"></strong></p>
+    <a class="btn btn-primary" href="dashboard.html#orders">View my orders</a> <button class="btn btn-outline" data-close>Close</button></div>
+</dialog>
+<div id="site-footer"></div><script src="js/api.js"></script><script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/main.js"></script></body></html>

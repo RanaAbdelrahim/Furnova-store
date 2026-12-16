@@ -1,4 +1,4 @@
-# Furniture Store — Phase 2 (Back-end + Front-end integration)
+# Furniture Store
 
 A furniture e-commerce website. **Phase 1** was the front-end (7 pages). **Phase 2** adds a real back-end
 (Node.js + Express + MongoDB + Mongoose) and connects every page to it with `fetch()`, so products, accounts and

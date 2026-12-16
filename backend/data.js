@@ -143,7 +143,7 @@ const original = [
     rating: 4.5, reviews: 109, popularity: 69, dimensions: { width: 80, depth: 30, height: 180 } },
   { name: 'Three-Door Wardrobe', category: 'Storage', priceEGP: 12500,
     description: 'Spacious wardrobe with a mirror door, hanging rail and drawers.',
-    material: 'MDF with veneer', color: 'Light oak', stock: 7, featured: true,   // (a comma was missing after this entry in the original file)
+    material: 'MDF with veneer', color: 'Light oak', stock: 7, featured: true,
     rating: 4.5, reviews: 62, popularity: 73, dimensions: { width: 135, depth: 55, height: 200 } },
   { name: 'TV Stand with Drawers', category: 'Storage', priceEGP: 6900,
     description: 'Low TV stand with two drawers and an open shelf for your devices.',
